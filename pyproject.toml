@@ -1,0 +1,13 @@
+[project]
+name = "rlsb"
+version = "0.1.0"
+description = "From-scratch implementations of Sutton & Barto (2nd ed.)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib", "scipy", "tqdm", "jupyterlab", "pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rlsb*"]
